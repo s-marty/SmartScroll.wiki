@@ -14,7 +14,7 @@
 <p>Please note: This script is only maintained for the following browsers...</p>
 <ul>
 <li> Gecko based browsers like Firefox v57 or greater</li>
-<li> Webkit based browsers like Chrome v62 or greater</li>
+<li> Webkit or Blink based browsers like Chrome v62 or greater</li>
 </ul>
 <br>
 <h2>Usage</h2>
